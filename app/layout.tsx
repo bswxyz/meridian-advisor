@@ -23,7 +23,7 @@ const mono = JetBrains_Mono({
 export const metadata: Metadata = {
   title: 'Meridian — a steady paycheck, invented from an unsteady one',
   description:
-    'Meridian is a robo-advisor for freelancers and gig workers: it smooths irregular income into a monthly salary, sets tax aside before you can spend it, and invests the overflow. A Fable design-showcase concept.',
+    'Meridian is a robo-advisor for freelancers and gig workers: it smooths irregular income into a monthly salary, sets tax aside before you can spend it, and invests the overflow. A Parable design-showcase concept.',
   openGraph: {
     title: 'Meridian — automated investing for the self-employed',
     description:

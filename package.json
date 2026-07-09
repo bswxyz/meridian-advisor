@@ -2,7 +2,7 @@
   "name": "meridian-advisor",
   "version": "1.0.0",
   "private": true,
-  "description": "Meridian — robo-advisor for freelancers & gig workers. Fable design showcase.",
+  "description": "Meridian — robo-advisor for freelancers & gig workers. Parable design showcase.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

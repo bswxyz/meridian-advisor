@@ -4,7 +4,7 @@
 
 A robo-advisor concept for freelancers and gig workers — income smoothing, an automatic tax
 pot, and a rebalanced ETF portfolio, sold through one live projection chart. Part of the
-[Fable 25 design showcase](https://bswxyz.github.io/fable-hub/).
+[Parable 25 design showcase](https://bswxyz.github.io/fable-hub/).
 
 ---
 
@@ -96,5 +96,5 @@ radiogroup), the reduced-motion strategy, and the entire visual system.
 
 ## License
 
-[MIT](LICENSE). Design & build by **Fable** (Anthropic's Claude). No photographic assets —
+[MIT](LICENSE). Design & build by **Parable** (Anthropic's Claude). No photographic assets —
 every visual is React-rendered SVG/CSS.

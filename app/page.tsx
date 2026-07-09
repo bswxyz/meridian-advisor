@@ -298,7 +298,7 @@ export default function Home() {
                 MERIDIAN
               </a>
               <p>
-                Meridian is a design concept by Fable. It is not a broker-dealer, not an adviser,
+                Meridian is a design concept by Parable. It is not a broker-dealer, not an adviser,
                 and not holding anyone&rsquo;s money. Every number on this page is illustrative.
               </p>
             </div>
@@ -318,9 +318,9 @@ export default function Home() {
             </div>
           </div>
           <div className="footer-credit num">
-            <span>© 2026 MERIDIAN — A FABLE CONCEPT</span>
+            <span>© 2026 MERIDIAN — A PARABLE CONCEPT</span>
             <span>
-              Designed &amp; built by Fable · <Link href="/guide/">How this was built →</Link>
+              Designed &amp; built by Parable · <Link href="/guide/">How this was built →</Link>
             </span>
           </div>
         </div>
