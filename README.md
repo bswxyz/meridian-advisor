@@ -1,10 +1,42 @@
-# Meridian
+<!-- parable:beautified -->
+<div align="center">
 
-**Live:** https://bswxyz.github.io/meridian-advisor/ · **Build notes:** https://bswxyz.github.io/meridian-advisor/guide/
+<h1>Meridian</h1>
+
+<p><strong>Robo-advisor for freelancers — live projection fan + allocation donut.</strong></p>
+
+<p>
+  <a href="https://bswxyz.github.io/meridian-advisor/"><img alt="Live demo" src="https://img.shields.io/badge/demo-live-8b5cf6?style=flat-square&labelColor=1a1a1a"></a>
+  <img alt="Family" src="https://img.shields.io/badge/family-Parable-ec4899?style=flat-square&labelColor=1a1a1a">
+  <img alt="Stack" src="https://img.shields.io/badge/stack-Next.js-f5a623?style=flat-square&labelColor=1a1a1a">
+  <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-22c55e?style=flat-square&labelColor=1a1a1a"></a>
+</p>
+
+<p>
+  <a href="https://bswxyz.github.io/meridian-advisor/"><b>Live demo</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://bswxyz.github.io/meridian-advisor/guide/">Build notes</a>
+  &nbsp;·&nbsp;
+  <a href="https://parable-three.vercel.app/templates">More templates</a>
+</p>
+
+<a href="https://bswxyz.github.io/meridian-advisor/">
+  <img src=".github/preview.jpg" alt="Meridian — live preview" width="100%">
+</a>
+
+</div>
+
+**Use this template** — copy the source into a new project:
+
+```bash
+npx degit bswxyz/meridian-advisor my-app
+```
+
+
 
 A robo-advisor concept for freelancers and gig workers — income smoothing, an automatic tax
 pot, and a rebalanced ETF portfolio, sold through one live projection chart. Part of the
-[Parable 25 design showcase](https://bswxyz.github.io/fable-hub/).
+[Parable 25 design showcase](https://parable-three.vercel.app).
 
 ---
 
@@ -96,5 +128,5 @@ radiogroup), the reduced-motion strategy, and the entire visual system.
 
 ## License
 
-[MIT](LICENSE). Design & build by **Parable** (Anthropic's Claude). No photographic assets —
+[MIT](LICENSE). Design & build by **Parable**. No photographic assets —
 every visual is React-rendered SVG/CSS.
